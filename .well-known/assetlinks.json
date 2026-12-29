@@ -1,8 +1,18 @@
-[{
+[
+ {
   "relation": ["delegate_permission/common.handle_all_urls"],
   "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.mayas1984maha1989_ux.twa",
-    "sha256_cert_fingerprints": ["B8:45:F0:1C:CE:1C:71:B5:1B:31:51:6C:70:39:1D:AC:4D:1E:13:5C:D7:65:44:BE:42:83:72:6C:0C:B8:B9:EE"]
+   "namespace": "android_app",
+   "package_name": "io.github.mayas1984maha1989_ux.twa",
+   "sha256_cert_fingerprints": ["B8:45:F0:1C:CE:1C:71:B5:1B:31:51:6C:70:39:1D:AC:4D:1E:13:5C:D7:65:44:BE:42:83:72:6C:0C:B8:B9:EE"]
   }
-}]
+ },
+ {
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "io.github.albasha.twa",
+   "sha256_cert_fingerprints": ["11:01:84:ED:C9:66:18:45:03:67:36:E9:78:C9:9A:FE:6F:E8:04:29:26:0F:9E:8C:E4:E2:AD:60:60:1B:28:EB"]
+  }
+ }
+]
